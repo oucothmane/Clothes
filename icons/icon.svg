@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="56" y1="24" x2="456" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#26231F"/>
+      <stop offset="100%" stop-color="#121110"/>
+    </linearGradient>
+    <linearGradient id="camel-grad" x1="148" y1="268" x2="236" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D2955B"/>
+      <stop offset="100%" stop-color="#A66B36"/>
+    </linearGradient>
+    <linearGradient id="olive-grad" x1="276" y1="268" x2="364" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#768557"/>
+      <stop offset="100%" stop-color="#4D5838"/>
+    </linearGradient>
+    <linearGradient id="cream-grad" x1="216" y1="274" x2="296" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#E8DFCE"/>
+    </linearGradient>
+    <linearGradient id="frame-grad" x1="80" y1="40" x2="432" y2="472" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8D5BA" stop-opacity="0.36"/>
+      <stop offset="50%" stop-color="#C88B52" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E8D5BA" stop-opacity="0.30"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Luxury obsidian squircle base -->
+  <rect width="512" height="512" rx="116" fill="url(#bg-grad)"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" stroke="url(#frame-grad)" stroke-width="3.5"/>
+
+  <!-- Sculpted tailor's hanger hook -->
+  <path
+    d="M232 126C232 108.3 246.3 94 264 94C281.7 94 296 108.3 296 126C296 140 286.8 149.4 272.5 156.4C261.8 161.6 256 168 256 179V188"
+    stroke="#F5EFE6"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Sculpted hanger shoulders with smooth rounded corners -->
+  <path
+    d="M256 188L116 263Q101 271 104 282Q107 291 124 291H388Q405 291 408 282Q411 271 396 263L256 188Z"
+    stroke="#F5EFE6"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Symmetrical hanging fabric swatches: Camel (left), Olive (right), Cream (center front) -->
+  <g transform="rotate(-7 202 291)">
+    <rect x="150" y="287" width="84" height="122" rx="18" fill="url(#camel-grad)" stroke="#171513" stroke-width="6"/>
+  </g>
+  <g transform="rotate(7 310 291)">
+    <rect x="278" y="287" width="84" height="122" rx="18" fill="url(#olive-grad)" stroke="#171513" stroke-width="6"/>
+  </g>
+  <rect x="213" y="285" width="86" height="136" rx="18" fill="url(#cream-grad)" stroke="#171513" stroke-width="7"/>
+
+  <!-- Refined stitch detail on front cream swatch -->
+  <line x1="238" y1="391" x2="274" y2="391" stroke="#B57A44" stroke-width="5.5" stroke-linecap="round"/>
+
+  <!-- Crisp hanger crossbar passing cleanly over swatch tops -->
+  <line x1="138" y1="291" x2="374" y2="291" stroke="#F5EFE6" stroke-width="15" stroke-linecap="round"/>
+</svg>
