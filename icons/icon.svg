@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="obsidian-bg" cx="50%" cy="18%" r="78%" fx="50%" fy="14%">
+      <stop offset="0%" stop-color="#282B32"/>
+      <stop offset="52%" stop-color="#14161B"/>
+      <stop offset="100%" stop-color="#0B0D11"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Full-bleed matte obsidian canvas matching Mon Plan Finance & Mon Plan Santé -->
+  <rect width="512" height="512" fill="url(#obsidian-bg)"/>
+
+  <!-- Bold minimalist pure-white clothes hanger (Apple SF Symbol geometry) -->
+  <!-- Hook -->
+  <path
+    d="M218 176C218 153 235.5 136 256 136C277.5 136 294 152.5 294 173C294 190 283 201 267.5 210C259.5 214.5 256 221 256 231V242"
+    stroke="#FFFFFF"
+    stroke-width="26"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Sculpted shoulders & crisp open crossbar -->
+  <path
+    d="M256 242L108 326C95 333.5 100.5 356 116 356H396C411.5 356 417 333.5 404 326L256 242Z"
+    stroke="#FFFFFF"
+    stroke-width="26"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
